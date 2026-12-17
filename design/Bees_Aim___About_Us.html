@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Bees Aim</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4c8f2bf24f2dbdf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#141418',
+        'brand-teal': '#AE0F8E',
+        'brand-forest': '#87006D',
+        'brand-amber': '#B01390',
+        'success': '#0D7A5F',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1F',
+        'light-on-primary-container': '#E4E1E7',
+        'light-secondary': '#AE0F8E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD8ED',
+        'light-on-secondary-container': '#3B002E',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6EAF6',
+        'light-on-tertiary-container': '#5F004D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF7FC',
+        'light-on-background': '#1F1A22',
+        'light-surface': '#FFF7FC',
+        'light-surface-dim': '#E2D7E2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF0FC',
+        'light-surface-container': '#F6EAF6',
+        'light-surface-container-high': '#F0E5F0',
+        'light-surface-container-highest': '#EADFEB',
+        'light-on-surface': '#1F1A22',
+        'light-surface-variant': '#E4E1E7',
+        'light-on-surface-variant': '#47464B',
+        'light-outline': '#78767B',
+        'light-outline-variant': '#C8C5CB',
+        'light-inverse-surface': '#342E37',
+        'light-inverse-on-surface': '#F9EDF9',
+        'light-inverse-primary': '#C8C5CB',
+        'dark-primary': '#C8C5CB',
+        'dark-on-primary': '#303034',
+        'dark-primary-container': '#141418',
+        'dark-on-primary-container': '#E4E1E7',
+        'dark-secondary': '#FFADE0',
+        'dark-on-secondary': '#5F004D',
+        'dark-secondary-container': '#A70289',
+        'dark-on-secondary-container': '#FFBEE5',
+        'dark-tertiary': '#CDC5BB',
+        'dark-on-tertiary': '#343029',
+        'dark-tertiary-container': '#17140E',
+        'dark-on-tertiary-container': '#E9E1D7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171119',
+        'dark-on-background': '#EADFEB',
+        'dark-surface': '#171119',
+        'dark-surface-dim': '#171119',
+        'dark-surface-bright': '#3D3740',
+        'dark-surface-container-lowest': '#110C14',
+        'dark-surface-container-low': '#1F1A22',
+        'dark-surface-container': '#231E26',
+        'dark-surface-container-high': '#2E2830',
+        'dark-surface-container-highest': '#39333B',
+        'dark-on-surface': '#EADFEB',
+        'dark-surface-variant': '#47464B',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#929095',
+        'dark-outline-variant': '#47464B',
+        'dark-inverse-surface': '#EADFEB',
+        'dark-inverse-on-surface': '#342E37',
+        'dark-inverse-primary': '#5F5E63',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Corporate Header (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/BeesAimHome.html" class="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded-DEFAULT">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPRqIgs7fjp54AT1UK7Uhn27RZV01bRV047y-tTXpbo1RUx1SA1XNZzcrdzkqLpk1Fkqxo3Iljmkaq2Qe8OW_Mg02RxW3oOCVPpvtyjyaAjc8xRbP6r_goPn1K9RaQmudk-t52iy49UcEzu8JMUxfNFLHE32Oe6Mduuc05ETCwtb1wbdFoz2HBbYxWYn5P7SsAnyjVFgMFvgqTDIStKp1lWPYwgctd-RpRpaO1Dz9lovTmX7xV9Y0o28M" alt="Bees Aim" class="h-14 w-auto object-contain" data-stitch-original-src="0ef57b01c038e62e===../../uploads/beesaim_logo-f14c10.png">
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/BeesAimHome.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary">Home</a>
+          <a href="../find-jobs/FindJobs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary">Find Jobs</a>
+          <a href="../home/BeesAimHome.html#industries" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary">Industries</a>
+          <a href="../recruitment-services/RecruitmentServices.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary">Services</a>
+          <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary">About Us</a>
+          <a href="../home/BeesAimHome.html#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../candidate-login/CandidateLogin.html" class="hidden sm:inline-flex px-4 py-2 rounded-DEFAULT text-light-primary hover:bg-light-surface-container-low font-label text-label-lg">Candidate Login</a>
+          <a href="../employer-registration/EmployerRegistration.html" class="px-4 py-2.5 rounded-DEFAULT bg-light-secondary text-light-on-secondary hover:bg-brand-forest font-label text-label-lg shadow-sm">Hire Talent</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="top" class="bg-light-primary-container text-light-on-primary py-section-sm lg:py-gutter-xl border-b border-light-primary">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <span class="self-start px-2.5 py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm">About Bees Aim</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">
+            Ethical, Domain-Led Recruitment Across India &amp; Global Markets
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty">
+            Bees Aim bridges ambitious professionals and leading organizations with transparent screening, verified credentials, and dedicated placement support.
+          </p>
+        </div>
+        <div class="lg:col-span-5 rounded-xl overflow-hidden border border-light-on-primary-container/20">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiWNZDYfbgnLKei1GLP5YHsvO6Gz6VnBPy1MzKf3e-RsAFqbUUl3txsTnHIEuImrUdRLYMvP_luAubx3j8Jk3HRgWg0IkhBrMj88DxLIf6waDBzRLHnjiAYJnJZo8U5AvhYJPIUwIT1igT8SYOU1nv_iLOysyNsD95NPFJAGLQT-ET720IHQfE2u_WIKermXyHxaG90JtT9KAsFDT9-xK4L_Zg_ntI1CBwrdU4VjlUfVmdOVasYlvxjlPc" alt="Bees Aim recruitment leadership team" class="w-full h-64 lg:h-72 object-cover" data-stitch-original-src="af8beec37189aa10===../../images/hero_recruitment.jpg">
+        </div>
+      </div>
+    </section>
+
+    <main class="flex-1 py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg shadow-sm">
+            <span class="material-symbols-outlined text-light-secondary text-[28px] mb-3" aria-hidden="true">visibility</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary mb-2">Our Vision</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              To be the most trusted talent mobility partner connecting Indian professionals with rewarding careers domestically and internationally.
+            </p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg shadow-sm">
+            <span class="material-symbols-outlined text-light-secondary text-[28px] mb-3" aria-hidden="true">handshake</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary mb-2">Zero Candidate Fees</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              We operate on strict ethical recruitment standards with transparent employer mandates and zero hidden placement charges for job seekers.
+            </p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg shadow-sm">
+            <span class="material-symbols-outlined text-light-secondary text-[28px] mb-3" aria-hidden="true">public</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary mb-2">Global Footprint</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Serving Bengaluru, Kochi, Mumbai, Hyderabad, and Delhi NCR alongside GCC, Europe, and APAC hiring hubs.
+            </p>
+          </article>
+        </section>
+
+        <section class="bg-light-surface-container-low rounded-md border border-light-outline-variant p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary mb-1">Ready to Work with Bees Aim?</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Register your candidate profile or submit a corporate hiring requirement today.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="../candidate-registration/CandidateRegistration.html" class="px-5 py-2.5 rounded-DEFAULT bg-light-secondary text-light-on-secondary hover:bg-brand-forest font-label text-label-lg">Register as Candidate</a>
+            <a href="../employer-registration/EmployerRegistration.html" class="px-5 py-2.5 rounded-DEFAULT border border-light-primary-container text-light-primary hover:bg-light-surface-container-lowest font-label text-label-lg">Hire Talent</a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Corporate Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-gutter-xl border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <div class="bg-light-surface-container-lowest p-2 rounded-DEFAULT">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPRqIgs7fjp54AT1UK7Uhn27RZV01bRV047y-tTXpbo1RUx1SA1XNZzcrdzkqLpk1Fkqxo3Iljmkaq2Qe8OW_Mg02RxW3oOCVPpvtyjyaAjc8xRbP6r_goPn1K9RaQmudk-t52iy49UcEzu8JMUxfNFLHE32Oe6Mduuc05ETCwtb1wbdFoz2HBbYxWYn5P7SsAnyjVFgMFvgqTDIStKp1lWPYwgctd-RpRpaO1Dz9lovTmX7xV9Y0o28M" alt="Bees Aim" class="h-11 w-auto object-contain" data-stitch-original-src="0ef57b01c038e62e===../../uploads/beesaim_logo-f14c10.png">
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">© 2026 Bees Aim Job Recruitment &amp; Career Placement.</p>
+        </div>
+        <div class="flex items-center gap-gutter-lg font-body text-body-sm text-light-on-primary-container">
+          <a href="../home/BeesAimHome.html" class="hover:text-light-on-primary">Home</a>
+          <a href="../find-jobs/FindJobs.html" class="hover:text-light-on-primary">Find Jobs</a>
+          <a href="../legal/PrivacyAndTerms.html" class="hover:text-light-on-primary">Privacy &amp; Terms</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

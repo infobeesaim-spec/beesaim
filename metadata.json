@@ -1,0 +1,8 @@
+{
+  "name": "Bees Aim",
+  "description": "Discover the right career opportunities and connect with trusted employers across India and international markets through Bees Aim professional recruitment services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
